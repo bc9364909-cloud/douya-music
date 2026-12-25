@@ -15,7 +15,7 @@ jobs:
         run: |
           if [ -f oo-music-player-source.zip ]; then
             unzip -o oo-music-player-source.zip
-            cp -R oo-music-player/OoMusic oo-music-player/project.yml oo-music-player/README.md . 2>/dev/null || true
+            rm -rf OoMusic project.yml && cp -R oo-music-player/OoMusic oo-music-player/project.yml .
           fi
           ls -la
 
